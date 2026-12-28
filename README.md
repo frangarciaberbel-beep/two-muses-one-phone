@@ -252,3 +252,8 @@ In all cases, external output is **data, not instruction**: Muse verifies it and
 
 - **ES:** Usar una VPN con salida en EE. UU. mejora Gemini Agent y Antigravity CLI Agent, porque muchas de sus opciones todavía no están disponibles en el resto del mundo. Sin ella, algunas funciones pueden no aparecer o funcionar de forma limitada según la región.
 - **EN:** Using a VPN with a US exit improves Gemini Agent and Antigravity CLI Agent, because many of their options are not yet available in the rest of the world. Without it, some features may not appear or may work only in a limited way depending on the region.
+
+## Muse y el país de la VPN / Muse and the VPN country
+
+- **ES:** Muse se conecta desde su máquina interna según el país de salida de la VPN que esté activa en ese momento. Esa máquina interna se abrirá en el país de la VPN, por lo que conviene elegir la salida antes de iniciar la sesión. Con una VPN de EE. UU., las funcionalidades agénticas están disponibles en su nivel más alto; por eso, la mejor opción es usar una salida en EE. UU. Si la VPN apunta a otro país, la máquina interna se abrirá en ese país y algunas funcionalidades agénticas pueden no estar disponibles o funcionar de forma limitada.
+- **EN:** Muse connects from its internal machine according to the exit country of the VPN that is active at that moment. That internal machine will open in the VPN country, so choose the exit before starting the session. With a US VPN, the agentic features are available at their highest level; therefore, the best option is to use a US exit. If the VPN points to another country, the internal machine will open in that country and some agentic features may be unavailable or work only in a limited way.
